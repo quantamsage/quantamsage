@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<!-- BADGE:START --><a href="https://github.com/quantamsage?tab=repositories"><img src="https://img.shields.io/badge/projects-35_public-5b3fa0?style=flat-square&labelColor=0f0b1e" /></a><!-- BADGE:END -->
+<!-- BADGE:START --><a href="https://github.com/quantamsage?tab=repositories"><img src="https://img.shields.io/badge/projects-36_public-5b3fa0?style=flat-square&labelColor=0f0b1e" /></a><!-- BADGE:END -->
 <img src="https://img.shields.io/badge/status-open_to_work-e879f9?style=flat-square&labelColor=0f0b1e" />
 <img src="https://img.shields.io/badge/card-updated_daily-a78bfa?style=flat-square&labelColor=0f0b1e" />
 
@@ -22,7 +22,7 @@
 | **Model type** | Human · AI evaluator who also builds the tools |
 | **Specialisation** | AI output evaluation · inter-rater agreement · LLM-as-a-judge reliability · annotation QA · grounded generation |
 | **Languages** | Python · Go · TypeScript · SQL |
-| **Release** | `sage.v2026`, with <!-- COUNT:START -->35<!-- COUNT:END --> public checkpoints |
+| **Release** | `sage.v2026`, with <!-- COUNT:START -->36<!-- COUNT:END --> public checkpoints |
 | **License** | 🟢 Open to work |
 
 ## 🎯 Intended use
@@ -95,22 +95,23 @@
   <a href="https://github.com/quantamsage/shoebox"><img src="assets/cards/shoebox.svg?v=08db073" width="49%" alt="Shoebox" /></a>
   <a href="https://github.com/quantamsage/school-management-system"><img src="assets/cards/school-management-system.svg?v=3c4724e" width="49%" alt="School Management" /></a>
   <a href="https://github.com/quantamsage/contractor-application"><img src="assets/cards/contractor-application.svg?v=357e448" width="49%" alt="Contractor Application" /></a>
-  <a href="https://github.com/quantamsage/LogSense"><img src="assets/cards/LogSense.svg?v=1d413b0" width="49%" alt="LogSense" /></a>
-  <a href="https://github.com/quantamsage/DataWeave"><img src="assets/cards/DataWeave.svg?v=10fc9ea" width="49%" alt="DataWeave" /></a>
-  <a href="https://github.com/quantamsage/DataPilot"><img src="assets/cards/DataPilot.svg?v=6601030" width="49%" alt="DataPilot" /></a>
-  <a href="https://github.com/quantamsage/ApiForge"><img src="assets/cards/ApiForge.svg?v=cdc6080" width="49%" alt="ApiForge" /></a>
-  <a href="https://github.com/quantamsage/FeatureFlow"><img src="assets/cards/FeatureFlow.svg?v=19ca194" width="49%" alt="FeatureFlow" /></a>
-  <a href="https://github.com/quantamsage/Docx-editor"><img src="assets/cards/Docx-editor.svg?v=3f732c3" width="49%" alt="Docx-editor" /></a>
-  <a href="https://github.com/quantamsage/hirepath"><img src="assets/cards/hirepath.svg?v=296b916" width="49%" alt="hirepath" /></a>
-  <a href="https://github.com/quantamsage/snaplink"><img src="assets/cards/snaplink.svg?v=f3be9e4" width="49%" alt="snaplink" /></a>
-  <a href="https://github.com/quantamsage/gatherly"><img src="assets/cards/gatherly.svg?v=22d6fd8" width="49%" alt="gatherly" /></a>
-  <a href="https://github.com/quantamsage/fairshare"><img src="assets/cards/fairshare.svg?v=5a2b27f" width="49%" alt="fairshare" /></a>
-  <a href="https://github.com/quantamsage/whatsapp-storefront"><img src="assets/cards/whatsapp-storefront.svg?v=0d3b778" width="49%" alt="whatsapp-storefront" /></a>
-  <a href="https://github.com/quantamsage/inkwell"><img src="assets/cards/inkwell.svg?v=994679b" width="49%" alt="inkwell" /></a>
-  <a href="https://github.com/quantamsage/helpdesk-hub"><img src="assets/cards/helpdesk-hub.svg?v=50b5601" width="49%" alt="helpdesk-hub" /></a>
-  <a href="https://github.com/quantamsage/PriceScout"><img src="assets/cards/PriceScout.svg?v=81b3d7d" width="32.6%" alt="PriceScout" /></a>
-  <a href="https://github.com/quantamsage/DevShowCase"><img src="assets/cards/DevShowCase.svg?v=12b569a" width="32.6%" alt="DevShowCase" /></a>
-  <a href="https://github.com/quantamsage/kanban"><img src="assets/cards/kanban.svg?v=ad7586f" width="32.6%" alt="kanban" /></a>
+  <a href="https://github.com/quantamsage/modelgate"><img src="assets/cards/modelgate.svg?v=56b2217" width="49%" alt="modelgate" /></a>
+  <a href="https://github.com/quantamsage/LogSense"><img src="assets/cards/LogSense.svg?v=f0d2f08" width="49%" alt="LogSense" /></a>
+  <a href="https://github.com/quantamsage/DataWeave"><img src="assets/cards/DataWeave.svg?v=0b939d1" width="49%" alt="DataWeave" /></a>
+  <a href="https://github.com/quantamsage/DataPilot"><img src="assets/cards/DataPilot.svg?v=cf8dcf7" width="49%" alt="DataPilot" /></a>
+  <a href="https://github.com/quantamsage/ApiForge"><img src="assets/cards/ApiForge.svg?v=e581455" width="49%" alt="ApiForge" /></a>
+  <a href="https://github.com/quantamsage/FeatureFlow"><img src="assets/cards/FeatureFlow.svg?v=578555b" width="49%" alt="FeatureFlow" /></a>
+  <a href="https://github.com/quantamsage/Docx-editor"><img src="assets/cards/Docx-editor.svg?v=8a41330" width="49%" alt="Docx-editor" /></a>
+  <a href="https://github.com/quantamsage/hirepath"><img src="assets/cards/hirepath.svg?v=3d44468" width="49%" alt="hirepath" /></a>
+  <a href="https://github.com/quantamsage/snaplink"><img src="assets/cards/snaplink.svg?v=fa39f66" width="49%" alt="snaplink" /></a>
+  <a href="https://github.com/quantamsage/gatherly"><img src="assets/cards/gatherly.svg?v=0727902" width="49%" alt="gatherly" /></a>
+  <a href="https://github.com/quantamsage/fairshare"><img src="assets/cards/fairshare.svg?v=d40164c" width="49%" alt="fairshare" /></a>
+  <a href="https://github.com/quantamsage/whatsapp-storefront"><img src="assets/cards/whatsapp-storefront.svg?v=403793a" width="49%" alt="whatsapp-storefront" /></a>
+  <a href="https://github.com/quantamsage/inkwell"><img src="assets/cards/inkwell.svg?v=bc80ed7" width="49%" alt="inkwell" /></a>
+  <a href="https://github.com/quantamsage/helpdesk-hub"><img src="assets/cards/helpdesk-hub.svg?v=2090408" width="49%" alt="helpdesk-hub" /></a>
+  <a href="https://github.com/quantamsage/PriceScout"><img src="assets/cards/PriceScout.svg?v=7b7d498" width="49%" alt="PriceScout" /></a>
+  <a href="https://github.com/quantamsage/DevShowCase"><img src="assets/cards/DevShowCase.svg?v=c501ee8" width="49%" alt="DevShowCase" /></a>
+  <a href="https://github.com/quantamsage/kanban"><img src="assets/cards/kanban.svg?v=bf6cb23" width="49%" alt="kanban" /></a>
 </p>
 <!-- PROJECTS:END -->
 
