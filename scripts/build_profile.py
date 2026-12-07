@@ -23,33 +23,43 @@ ROOT = Path(__file__).resolve().parent.parent
 CARDS = ROOT / "assets" / "cards"
 README = ROOT / "README.md"
 
-# Repos to leave out (duplicates / empty repos).
-EXCLUDE = {"Airtable-contractor-App", "Airtable-contractor-application-"}
+# Repos to leave out (duplicates / empty repos). contractor-application duplicates
+# Airtable-contractor-App, and shoebox duplicates github-resume-generator.
+EXCLUDE = {"Airtable-contractor-App", "Airtable-contractor-application-",
+           "contractor-application", "shoebox"}
 
 # Card text for each repo: (display name, one-line pitch). New repos fall back to
 # their GitHub name and description.
 CARD_TEXT = {
+    "modelgate": ("ModelGate", "Release gate for credit-risk models: bootstrap intervals, drift, SHAP, stress tests, pass/fail criteria."),
     "rubricops": ("RubricOps", "Versioned rubrics, independent scoring, reviewer audits and adjudication, with Cohen's kappa and overturn rates."),
     "judgecheck": ("JudgeCheck", "How far can LLM judges be trusted? Agreement, position bias and verbosity bias against MT-Bench experts."),
     "labellint": ("LabelLint", "Offline annotation audit that flags contradictions, duplicate rationales and speed anomalies, with evidence."),
     "patchbench": ("PatchBench", "SWE-bench-style runner: does a patch fix the issue without breaking tests? Checked in isolated Docker."),
+    "segqa": ("SegQA", "QA for 3D medical-image segmentations: Dice and HD95, multi-rater agreement, DICOM de-identification checks."),
+    "ledgerline": ("Ledgerline", "Payments and double-entry ledger API: idempotency keys, signed webhooks, SQL reconciliation, Postgres and Redis."),
     "reference-based-revision-tool": ("Revision Tool", "Answers past exam questions from your own notes first, and checks every cited quote against the page."),
     "citewise-ai": ("CiteWise AI", "Finds real academic references via Crossref and OpenAlex and formats APA 7 or Harvard. Never invents a DOI."),
     "github-resume-generator": ("GitHub → Resume", "Turns a public GitHub profile into an editable, ATS-friendly resume with validated AI output and PDF export."),
-    "shoebox": ("Shoebox", "Single-vendor shoe store in one Go binary: filters, size and colour stock, cart, checkout, vendor dashboard."),
     "school-management-system": ("School Management", "Self-contained web app for students, exam results and fees, with staff and parent access."),
-    "contractor-application": ("Contractor Application", "Airtable-backed pipeline for collecting and processing contractor applications."),
 }
 
+# The first three groups follow the three strands of the CV.
 GROUP = {
+    "modelgate": "validation",
     "rubricops": "eval", "judgecheck": "eval", "labellint": "eval", "patchbench": "eval",
+    "segqa": "eval",
+    "ledgerline": "backend", "helpdesk-hub": "backend", "hirepath": "backend",
+    "snaplink": "backend", "gatherly": "backend", "fairshare": "backend",
     "reference-based-revision-tool": "ai", "citewise-ai": "ai", "github-resume-generator": "ai",
-    "shoebox": "app", "school-management-system": "app", "contractor-application": "app",
+    "school-management-system": "app",
 }
 GROUPS = [  # key, heading, accent, gradient end
+    ("validation", "📐 ML model validation & risk", "#99f6e4", "#14b8a6"),
     ("eval", "🧪 AI evaluation & data quality", "#c4a7ff", "#8b6cf0"),
+    ("backend", "🏦 Backend & fintech engineering", "#fcd34d", "#d97706"),
     ("ai", "📚 Grounded AI apps", "#f0abfc", "#c026d3"),
-    ("app", "🛠️ Web apps", "#a5b4fc", "#6366f1"),
+    ("app", "🛠️ Other projects", "#a5b4fc", "#6366f1"),
 ]
 EVAL_WORDS = re.compile(r"\b(evaluat\w*|judge\w*|rubric\w*|annotat\w*|label\w*|bench\w*|agreement)\b", re.I)
 AI_WORDS = re.compile(r"\b(ai|llm|llms|claude|gemini|openai|gpt)\b", re.I)
