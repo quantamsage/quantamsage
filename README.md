@@ -19,15 +19,17 @@
 | | |
 |:--|:--|
 | **Developed by** | Quantam Sage |
-| **Model type** | Human · AI evaluator who also builds the tools |
-| **Specialisation** | AI output evaluation · inter-rater agreement · LLM-as-a-judge reliability · annotation QA · grounded generation |
+| **Model type** | Human · validates ML models, evaluates AI, and builds the backends around them |
+| **Specialisation** | ML model validation (drift, explainability, stress testing) · AI output evaluation · inter-rater agreement · LLM-as-a-judge reliability · medical-imaging QA · payments backends |
 | **Languages** | Python · Go · TypeScript · SQL |
 | **Release** | `sage.v2026`, with <!-- COUNT:START -->15<!-- COUNT:END --> public checkpoints |
 | **License** | 🟢 Open to work |
 
 ## 🎯 Intended use
 
+- ✅ Roles in **ML model validation and model risk**
 - ✅ Roles in **AI evaluation, data quality and analytics**
+- ✅ **Backend engineering** in Python for fintech
 - ✅ Designing rubrics, and measuring whether raters (human or model) actually agree
 - ✅ Building AI tools that show their sources and survive their own tests
 
@@ -41,7 +43,7 @@
 
 ## 📊 Benchmark highlights
 
-<img width="100%" src="assets/metrics.svg?v=1" alt="About 3,300 MT-Bench expert votes, 92 tests, 97% coverage, 5 pipeline checkpoints, 10 public projects" />
+<img width="100%" src="assets/metrics.svg?v=1" alt="About 3,300 MT-Bench expert votes, 92 tests, 97% coverage, 5 pipeline checkpoints, and the number of public projects" />
 
 ## 🧪 Evaluation protocol
 
@@ -49,12 +51,15 @@
 
 | Checkpoint | Result | Evidence |
 |:--|:--:|:--|
+| Validates a model before release | ✅ | Bootstrap intervals, PSI drift, SHAP and stress scenarios, gated by YAML pass/fail criteria in `modelgate` |
 | Measures rater agreement | ✅ | Cohen's kappa, exact agreement and overturn rate across independent scorers in `rubricops` |
 | Knows when an AI judge is biased | ✅ | Position and verbosity bias against ~3,300 MT-Bench expert votes in `judgecheck` |
 | Audits training labels | ✅ | Flags contradictions, duplicate rationales and speed anomalies, with evidence for each, in `labellint` |
 | Doesn't let AI invent sources | ✅ | Every quote checked against its source page in `reference-based-revision-tool`; only real Crossref/OpenAlex records in `citewise-ai` |
+| Checks medical-image segmentations | ✅ | Dice, HD95 (cross-checked against SimpleITK), rater agreement and DICOM de-identification checks in `segqa` |
+| Keeps the books balanced | ✅ | Double entry enforced by PostgreSQL constraints, idempotency keys and SQL reconciliation in `ledgerline` |
 | Tests before shipping | ✅ | 92 tests + CI in `judgecheck` · 97% coverage in `labellint` · Playwright browser tests in `rubricops` |
-| Sandboxed patch evaluation | 🔄 | `patchbench` runs a repo's own tests in isolated Docker containers (in progress) |
+| Sandboxed patch evaluation | ✅ | `patchbench` grades a patch with SWE-bench-style FAIL_TO_PASS / PASS_TO_PASS checks, in a network-less, non-root container |
 
 <img width="100%" src="assets/divider.svg?v=lav" />
 
@@ -121,7 +126,7 @@
 
 An honest model card lists what isn't finished yet.
 
-- 🔄 **PatchBench is in progress.** Sandboxed patch evaluation is the current focus.
+- 🧪 **ModelGate, SegQA and Ledgerline use only synthetic or fictional data**, and their READMEs say so.
 - ⏳ **JudgeCheck's model-judge study is still running.** Results get published when they're real, not before.
 - 🧪 **LabelLint's scores come from synthetic data**, and its README says so.
 
@@ -134,7 +139,7 @@ If this model is useful to you, please cite it. Better still, get in touch:
 ```bibtex
 @person{ndungu2026judy,
   name   = {Quantam Sage},
-  focus  = {AI evaluation, data quality, analytics},
+  focus  = {ML model validation, AI evaluation, backend engineering},
   github = {github.com/quantamsage},
   email  = {judyjudith119@gmail.com},
   status = {open to work}
