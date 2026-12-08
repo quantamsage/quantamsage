@@ -21,5 +21,5 @@
 <text x="24" y="52" fill="#ede7ff" font-size="17" font-weight="700">PatchBench</text>
 <text x="256" y="30" fill="#c4a7ff" font-size="16" text-anchor="end">↗</text>
 <text x="24" y="80" fill="#c3b6e6" font-size="13">SWE-bench-style runner: does a patch</text><text x="24" y="98" fill="#c3b6e6" font-size="13">fix the issue without breaking</text><text x="24" y="116" fill="#c3b6e6" font-size="13">tests? Checked in isolated Docker.</text>
-
+<circle cx="30" cy="178" r="5" fill="#3572A5"/><text x="42" y="182" fill="#a99cc8" font-size="12">Python</text>
 </svg>
