@@ -69,36 +69,48 @@
 ## 📦 Released checkpoints
 
 <!-- PROJECTS:START -->
+**📐 ML model validation & risk**
+
+<p align="center">
+  <a href="https://github.com/quantamsage/modelgate"><img src="assets/cards/modelgate.svg?v=9e2876f" width="49%" alt="ModelGate" /></a>
+</p>
+
+
 **🧪 AI evaluation & data quality**
 
 <p align="center">
-  <a href="https://github.com/quantamsage/rubricops"><img src="assets/cards/rubricops.svg?v=79d9ce5" width="49%" alt="RubricOps" /></a>
-  <a href="https://github.com/quantamsage/judgecheck"><img src="assets/cards/judgecheck.svg?v=eefa9b9" width="49%" alt="JudgeCheck" /></a>
-  <a href="https://github.com/quantamsage/labellint"><img src="assets/cards/labellint.svg?v=6567370" width="49%" alt="LabelLint" /></a>
-  <a href="https://github.com/quantamsage/patchbench"><img src="assets/cards/patchbench.svg?v=fc0f522" width="49%" alt="PatchBench" /></a>
-  <a href="https://github.com/quantamsage/segqa"><img src="assets/cards/segqa.svg?v=a2b0bb7" width="49%" alt="segqa" /></a>
-  <a href="https://github.com/quantamsage/llm-response-evaluator"><img src="assets/cards/llm-response-evaluator.svg?v=3949c64" width="49%" alt="llm-response-evaluator" /></a>
+  <a href="https://github.com/quantamsage/rubricops"><img src="assets/cards/rubricops.svg?v=6c4158d" width="49%" alt="RubricOps" /></a>
+  <a href="https://github.com/quantamsage/judgecheck"><img src="assets/cards/judgecheck.svg?v=b4f0af0" width="49%" alt="JudgeCheck" /></a>
+  <a href="https://github.com/quantamsage/labellint"><img src="assets/cards/labellint.svg?v=920afbb" width="49%" alt="LabelLint" /></a>
+  <a href="https://github.com/quantamsage/patchbench"><img src="assets/cards/patchbench.svg?v=68de52a" width="49%" alt="PatchBench" /></a>
+  <a href="https://github.com/quantamsage/segqa"><img src="assets/cards/segqa.svg?v=1df206d" width="49%" alt="SegQA" /></a>
+  <a href="https://github.com/quantamsage/llm-response-evaluator"><img src="assets/cards/llm-response-evaluator.svg?v=43ecd3e" width="49%" alt="llm-response-evaluator" /></a>
+</p>
+
+
+**🏦 Backend & fintech engineering**
+
+<p align="center">
+  <a href="https://github.com/quantamsage/ledgerline"><img src="assets/cards/ledgerline.svg?v=ee75fff" width="49%" alt="Ledgerline" /></a>
 </p>
 
 
 **📚 Grounded AI apps**
 
 <p align="center">
-  <a href="https://github.com/quantamsage/reference-based-revision-tool"><img src="assets/cards/reference-based-revision-tool.svg?v=8c7407a" width="49%" alt="Revision Tool" /></a>
-  <a href="https://github.com/quantamsage/citewise-ai"><img src="assets/cards/citewise-ai.svg?v=b1409b9" width="49%" alt="CiteWise AI" /></a>
-  <a href="https://github.com/quantamsage/LogSense"><img src="assets/cards/LogSense.svg?v=8bc2753" width="49%" alt="LogSense" /></a>
-  <a href="https://github.com/quantamsage/DataPilot"><img src="assets/cards/DataPilot.svg?v=e4ad9b8" width="49%" alt="DataPilot" /></a>
-  <a href="https://github.com/quantamsage/ApiForge"><img src="assets/cards/ApiForge.svg?v=5b6a819" width="49%" alt="ApiForge" /></a>
-  <a href="https://github.com/quantamsage/secassess-mcp"><img src="assets/cards/secassess-mcp.svg?v=ebf0728" width="49%" alt="secassess-mcp" /></a>
+  <a href="https://github.com/quantamsage/reference-based-revision-tool"><img src="assets/cards/reference-based-revision-tool.svg?v=29f2d9a" width="49%" alt="Revision Tool" /></a>
+  <a href="https://github.com/quantamsage/citewise-ai"><img src="assets/cards/citewise-ai.svg?v=983aa34" width="49%" alt="CiteWise AI" /></a>
+  <a href="https://github.com/quantamsage/LogSense"><img src="assets/cards/LogSense.svg?v=45084f6" width="49%" alt="LogSense" /></a>
+  <a href="https://github.com/quantamsage/DataPilot"><img src="assets/cards/DataPilot.svg?v=306a65a" width="49%" alt="DataPilot" /></a>
+  <a href="https://github.com/quantamsage/ApiForge"><img src="assets/cards/ApiForge.svg?v=034531a" width="49%" alt="ApiForge" /></a>
+  <a href="https://github.com/quantamsage/secassess-mcp"><img src="assets/cards/secassess-mcp.svg?v=1477b1c" width="49%" alt="secassess-mcp" /></a>
 </p>
 
 
-**🛠️ Web apps**
+**🛠️ Other projects**
 
 <p align="center">
-  <a href="https://github.com/quantamsage/ledgerline"><img src="assets/cards/ledgerline.svg?v=cf6eaea" width="32.6%" alt="ledgerline" /></a>
-  <a href="https://github.com/quantamsage/modelgate"><img src="assets/cards/modelgate.svg?v=3bdac67" width="32.6%" alt="modelgate" /></a>
-  <a href="https://github.com/quantamsage/whatsapp-storefront"><img src="assets/cards/whatsapp-storefront.svg?v=946bf4f" width="32.6%" alt="whatsapp-storefront" /></a>
+  <a href="https://github.com/quantamsage/whatsapp-storefront"><img src="assets/cards/whatsapp-storefront.svg?v=076a25a" width="49%" alt="whatsapp-storefront" /></a>
 </p>
 <!-- PROJECTS:END -->
 
