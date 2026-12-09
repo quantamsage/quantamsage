@@ -47,8 +47,8 @@ def hero():
     # breadcrumb, like a model hub page
     p.append(f'<g class="up" style="animation-delay:.1s">'
              + t(40, 48, f'models <tspan fill="{LINE}">/</tspan> quantamsage <tspan fill="{LINE}">/</tspan> '
-                 f'<tspan fill="{LAV}" font-weight="700">judy.v2026</tspan>', 14, DIM, font=MONO) + "</g>")
-    p.append(f'<g class="up" style="animation-delay:.25s">' + t(40, 118, "Judy Ndungu", 58, TITLE, 800) + "</g>")
+                 f'<tspan fill="{LAV}" font-weight="700">sage.v2026</tspan>', 14, DIM, font=MONO) + "</g>")
+    p.append(f'<g class="up" style="animation-delay:.25s">' + t(40, 118, "Quantam Sage", 58, TITLE, 800) + "</g>")
     p.append(f'<g class="up" style="animation-delay:.4s">'
              + t(42, 152, "A human model card · AI evaluation &amp; data quality", 18, SOFT) + "</g>")
 
@@ -88,7 +88,7 @@ def hero():
     p.append(t(gx + n * s / 2 - 4, gy + n * s + 18, "121 of 121 curious", 11, DIM, font=MONO, anchor="middle"))
 
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" '
-           f'aria-label="Judy Ndungu: a human model card for AI evaluation and data quality">'
+           f'aria-label="Quantam Sage: a human model card for AI evaluation and data quality">'
            f'<style>{"".join(css)}</style>{"".join(p)}</svg>\n')
     (ASSETS / "hero.svg").write_text(svg, encoding="utf-8")
 
@@ -163,7 +163,7 @@ def footer():
          f'<stop offset=".5" stop-color="{ORCHID}"/><stop offset="1" stop-color="{LAV}" stop-opacity="0"/></linearGradient></defs>',
          f'<rect x="0" y="14" width="{W}" height="2" fill="{LINE}"/>',
          f'<rect class="sw" x="0" y="13" width="260" height="4" rx="2" fill="url(#s)"/>',
-         t(W / 2, 54, f'■ end of model card <tspan fill="{LINE}">·</tspan> judy.v2026 '
+         t(W / 2, 54, f'■ end of model card <tspan fill="{LINE}">·</tspan> sage.v2026 '
            f'<tspan fill="{LINE}">·</tspan> <tspan fill="{PINK}">checkpoint saved ✓</tspan>', 14, DIM, 600, MONO, "middle"),
          t(W / 2, 78, f'evaluated honestly, shipped tested<tspan class="bl" fill="{LAV}"> ▍</tspan>', 12, DIM, 400, MONO, "middle")]
     svg = (f'<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}" role="img" '

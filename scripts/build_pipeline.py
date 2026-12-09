@@ -1,4 +1,4 @@
-"""Generate assets/trust-pipeline.svg: an AI answer travelling through Judy's tools.
+"""Generate assets/trust-pipeline.svg: an AI answer travelling through my tools.
 
 A packet (model_output.json) moves along a track and stops at five checkpoints.
 Each checkpoint lights up, runs a small animated test, and shows its result.
@@ -174,7 +174,7 @@ sy = CY + 70
 parts.append(f'<g class="{stamp}" style="transform-box:fill-box;transform-origin:center">'
              f'<rect x="{STAMP_X - 62}" y="{sy}" width="124" height="62" rx="8" fill="none" stroke="{ORCHID}" stroke-width="3"/>'
              + text(STAMP_X, sy + 30, "TRUSTED", 20, ORCHID, 800, SANS, "middle")
-             + text(STAMP_X, sy + 48, "judy.v2026", 10, PINK, 700, anchor="middle") + "</g>")
+             + text(STAMP_X, sy + 48, "sage.v2026", 10, PINK, 700, anchor="middle") + "</g>")
 parts.append(text(STAMP_X, CY + 26, "result", 12, DIM, anchor="middle", font=SANS))
 parts.append(f'<line x1="{STAMP_X}" y1="{TRACK_Y + 14}" x2="{STAMP_X}" y2="{CY + 8}" stroke="{LINE}" stroke-width="2" stroke-dasharray="3 4"/>')
 

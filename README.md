@@ -10,7 +10,7 @@
 
 > [!NOTE]
 > Every AI model ships with a **model card**: what it is, what it's for, how it was evaluated, and where it falls short.
-> Judy evaluates AI for a living, so here is hers.
+> I evaluate AI for a living, so here is mine.
 
 <img width="100%" src="assets/divider.svg?v=lav" />
 
@@ -19,9 +19,11 @@
 | | |
 |:--|:--|
 | **Developed by** | Quantam Sage |
+| **Objective** | Build tools where AI does the work, but something checkable decides whether to trust it |
 | **Model type** | Human · validates ML models, evaluates AI, and builds the backends around them |
 | **Specialisation** | ML model validation (drift, explainability, stress testing) · AI output evaluation · inter-rater agreement · LLM-as-a-judge reliability · medical-imaging QA · payments backends |
-| **Languages** | Python · Go · TypeScript · SQL |
+| **Languages** | Python · TypeScript · SQL · Go (learning) |
+| **Training method** | Human-in-the-loop: I write code with AI assistants, openly. I frame the problem, define what "correct" means, write the checks and review every result |
 | **Release** | `sage.v2026`, with <!-- COUNT:START -->15<!-- COUNT:END --> public checkpoints |
 | **License** | 🟢 Open to work |
 
@@ -47,7 +49,7 @@
 
 ## 🧪 Evaluation protocol
 
-<img width="100%" src="assets/trust-pipeline.svg?v=1" alt="Animated trust pipeline: an AI answer is checked by each of Judy's tools before it is stamped trusted" />
+<img width="100%" src="assets/trust-pipeline.svg?v=1" alt="Animated trust pipeline: an AI answer is checked by each of my tools before it is stamped trusted" />
 
 | Checkpoint | Result | Evidence |
 |:--|:--:|:--|
@@ -60,6 +62,7 @@
 | Keeps the books balanced | ✅ | Double entry enforced by PostgreSQL constraints, idempotency keys and SQL reconciliation in `ledgerline` |
 | Tests before shipping | ✅ | 92 tests + CI in `judgecheck` · 97% coverage in `labellint` · Playwright browser tests in `rubricops` |
 | Sandboxed patch evaluation | ✅ | `patchbench` grades a patch with SWE-bench-style FAIL_TO_PASS / PASS_TO_PASS checks, in a network-less, non-root container |
+| Keeps AI numbers grounded | 🧪 | In `DataPilot` the AI writes SQL but every number comes from the data; in `ApiForge` the AI never grades its own tests |
 
 <img width="100%" src="assets/divider.svg?v=lav" />
 
@@ -129,6 +132,7 @@ An honest model card lists what isn't finished yet.
 - 🧪 **ModelGate, SegQA and Ledgerline use only synthetic or fictional data**, and their READMEs say so.
 - ⏳ **JudgeCheck's model-judge study is still running.** Results get published when they're real, not before.
 - 🧪 **LabelLint's scores come from synthetic data**, and its README says so.
+- 🤖 **DataPilot, ApiForge and LogSense have only been tested with a scripted model.** Live-model results come next, including where they go wrong.
 
 <img width="100%" src="assets/divider.svg?v=lav" />
 
@@ -137,7 +141,7 @@ An honest model card lists what isn't finished yet.
 If this model is useful to you, please cite it. Better still, get in touch:
 
 ```bibtex
-@person{ndungu2026judy,
+@person{sage2026quantam,
   name   = {Quantam Sage},
   focus  = {ML model validation, AI evaluation, backend engineering},
   github = {github.com/quantamsage},
