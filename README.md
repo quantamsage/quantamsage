@@ -100,8 +100,8 @@
   <a href="https://github.com/quantamsage/reference-based-revision-tool"><img src="assets/cards/reference-based-revision-tool.svg?v=a95bb7b" width="49%" alt="Revision Tool" /></a>
   <a href="https://github.com/quantamsage/citewise-ai"><img src="assets/cards/citewise-ai.svg?v=7d17b11" width="49%" alt="CiteWise AI" /></a>
   <a href="https://github.com/quantamsage/LogSense"><img src="assets/cards/LogSense.svg?v=c61817d" width="32.6%" alt="LogSense" /></a>
-  <a href="https://github.com/quantamsage/DataPilot"><img src="assets/cards/DataPilot.svg?v=bbebce3" width="32.6%" alt="DataPilot" /></a>
-  <a href="https://github.com/quantamsage/ApiForge"><img src="assets/cards/ApiForge.svg?v=fa4fafd" width="32.6%" alt="ApiForge" /></a>
+  <a href="https://github.com/quantamsage/ApiForge"><img src="assets/cards/ApiForge.svg?v=5a280af" width="32.6%" alt="ApiForge" /></a>
+  <a href="https://github.com/quantamsage/DataPilot"><img src="assets/cards/DataPilot.svg?v=010dfbe" width="32.6%" alt="DataPilot" /></a>
 </p>
 <!-- PROJECTS:END -->
 
